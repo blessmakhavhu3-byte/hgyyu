@@ -1,0 +1,109 @@
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/900/bus
+dbus-update-activation-environment: setting DISPLAY=:0
+dbus-update-activation-environment: setting XAUTHORITY=/home/devasc/.Xauthority
+dbus-update-activation-environment: setting GTK_MODULES=appmenu-gtk-module:gail:atk-bridge:canberra-gtk-module
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting SHELL=/bin/bash
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting XDG_CONFIG_DIRS=/etc/xdg/xdg-mate:/etc/xdg
+dbus-update-activation-environment: setting XDG_SESSION_PATH=/org/freedesktop/DisplayManager/Session0
+dbus-update-activation-environment: setting LANGUAGE=en_US:
+dbus-update-activation-environment: setting DESKTOP_SESSION=mate
+dbus-update-activation-environment: setting GTK_MODULES=appmenu-gtk-module:gail:atk-bridge:canberra-gtk-module
+dbus-update-activation-environment: setting PWD=/home/devasc
+dbus-update-activation-environment: setting XDG_SESSION_DESKTOP=mate
+dbus-update-activation-environment: setting LOGNAME=devasc
+dbus-update-activation-environment: setting QT_QPA_PLATFORMTHEME=gtk2
+dbus-update-activation-environment: setting XDG_SESSION_TYPE=x11
+dbus-update-activation-environment: setting GPG_AGENT_INFO=/run/user/900/gnupg/S.gpg-agent:0:1
+dbus-update-activation-environment: setting XAUTHORITY=/home/devasc/.Xauthority
+dbus-update-activation-environment: setting XDG_GREETER_DATA_DIR=/var/lib/lightdm-data/devasc
+dbus-update-activation-environment: setting GDM_LANG=en_US
+dbus-update-activation-environment: setting HOME=/home/devasc
+dbus-update-activation-environment: setting IM_CONFIG_PHASE=1
+dbus-update-activation-environment: setting LANG=en_US.UTF-8
+dbus-update-activation-environment: setting XDG_CURRENT_DESKTOP=MATE
+dbus-update-activation-environment: setting XDG_SEAT_PATH=/org/freedesktop/DisplayManager/Seat0
+dbus-update-activation-environment: setting QT_DEVICE_PIXEL_RATIO=auto
+dbus-update-activation-environment: setting XDG_SESSION_CLASS=user
+dbus-update-activation-environment: setting GTK_OVERLAY_SCROLLING=0
+dbus-update-activation-environment: setting USER=devasc
+dbus-update-activation-environment: setting DISPLAY=:0
+dbus-update-activation-environment: setting SHLVL=1
+dbus-update-activation-environment: setting PT7HOME=/opt/pt
+dbus-update-activation-environment: setting UBUNTU_MENUPROXY=1
+dbus-update-activation-environment: setting XDG_RUNTIME_DIR=/run/user/900
+dbus-update-activation-environment: setting COMPIZ_CONFIG_PROFILE=mate
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/share/mate:/usr/local/share:/usr/share:/var/lib/snapd/desktop
+dbus-update-activation-environment: setting PATH=/home/devasc/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+dbus-update-activation-environment: setting GDMSESSION=mate
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/900/bus
+dbus-update-activation-environment: setting _=/usr/bin/dbus-update-activation-environment
+VBoxClient: error: No service specified. Quitting because nothing to do!
+VBoxClient: error: unrecognized option '--display'
+mate-session-check-accelerated: GL Helper exited with code 512
+libEGL warning: DRI2: failed to authenticate
+mate-session-check-accelerated: GLES Helper exited with code 512
+** Message: 17:43:17.884: couldn't access control socket: /run/user/900/keyring/control: No such file or directory
+mate-session[1640]: WARNING: Unable to find provider '' of required component 'dock'
+Window manager warning: Log level 128: unsetenv() is not thread-safe and should not be used after threads are created
+Window manager warning: Log level 128: Name com.canonical.AppMenu.Registrar does not exist on the session bus
+
+VBoxClient: error: No service specified. Quitting because nothing to do!
+VBoxClient: error: unrecognized option '--display'
+
+** (process:2017): WARNING **: 17:43:18.733: could not find the desktop file for 'org.gnome.Calendar.desktop'
+
+(process:2017): Indicator-Datetime-WARNING **: 17:43:18.930: Unrecognized TZID: 'Etc/Utc'
+
+(process:2017): Indicator-Datetime-WARNING **: 17:43:18.930: Unrecognized TZID: 'Etc/Utc'
+
+(process:2017): Indicator-Datetime-WARNING **: 17:43:18.941: Unrecognized TZID: 'Etc/Utc'
+
+(caja:1981): Gtk-WARNING **: 17:43:18.987: Failed to register client: GDBus.Error:org.gnome.SessionManager.AlreadyRegistered: Unable to register client
+
+(process:2136): indicator-sound-WARNING **: 17:43:18.995: volume-control-pulse.vala:744: Unable to connect to dbus server at 'unix:path=/run/user/900/pulse/dbus-socket': Could not connect: No such file or directory
+vmware-user: could not open /proc/fs/vmblock/dev
+
+(process:2017): Indicator-Datetime-WARNING **: 17:43:19.213: Unrecognized TZID: 'Etc/UTC'
+
+(process:2017): Indicator-Datetime-WARNING **: 17:43:19.213: Unrecognized TZID: 'Etc/UTC'
+
+(process:2017): Indicator-Datetime-WARNING **: 17:43:19.213: Unrecognized TZID: 'Etc/UTC'
+RuntimeError: object at 0x7f7d7777d700 of type RenameMenu is not initialized
+
+(process:2017): Indicator-Datetime-WARNING **: 17:43:21.672: Unrecognized TZID: 'Etc/UTC'
+
+(process:2017): Indicator-Datetime-WARNING **: 17:43:21.672: Unrecognized TZID: 'Etc/UTC'
+
+(process:2017): Indicator-Datetime-WARNING **: 17:43:21.673: Unrecognized TZID: 'Etc/UTC'
+INFO:root:The HUD is disabled via org.mate.hud in gsettings.
+Warning: 'sandbox' is not in the list of known options, but still passed to Electron/Chromium.
+Gtk-Message: 18:02:20.888: Failed to load module "appmenu-gtk-module"
+Gtk-Message: 18:02:20.889: Failed to load module "canberra-gtk-module"
+[6939:6939:1117/180221.187469:ERROR:edid_parser.cc(102)] Too short EDID data: manufacturer id
+[6939:7167:1117/180221.653075:ERROR:object_proxy.cc(632)] Failed to call method: org.freedesktop.DBus.ListActivatableNames: object_path= /org/freedesktop/DBus: org.freedesktop.DBus.Error.AccessDenied: An AppArmor policy prevents this sender from sending this message to this recipient; type="method_call", sender=":1.145" (uid=900 pid=6939 comm="/snap/chromium/1193/usr/lib/chromium-browser/chrom" label="snap.chromium.chromium (enforce)") interface="org.freedesktop.DBus" member="ListActivatableNames" error name="(unset)" requested_reply="0" destination="org.freedesktop.DBus" (bus)
+[7159:7159:1117/180223.118608:ERROR:viz_main_impl.cc(152)] Exiting GPU process due to errors during initialization
+[7178:7:1117/180223.231386:ERROR:command_buffer_proxy_impl.cc(122)] ContextResult::kTransientFailure: Failed to send GpuChannelMsg_CreateCommandBuffer.
+[6939:6939:1117/180227.268033:ERROR:CONSOLE(0)] "Access to XMLHttpRequest at 'https://ogads-pa.clients6.google.com/$rpc/google.internal.onegoogle.asyncdata.v1.AsyncDataService/GetAsyncData' from origin 'chrome-search://local-ntp' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: The value of the 'Access-Control-Allow-Credentials' header in the response is '' which must be 'true' when the request's credentials mode is 'include'. The credentials mode of requests initiated by the XMLHttpRequest is controlled by the withCredentials attribute.", source: chrome-search://local-ntp/local-ntp.html (0)
+Fontconfig error: Cannot load default config file: No such file: (null)
+Warning: 'sandbox' is not in the list of known options, but still passed to Electron/Chromium.
+Gtk-Message: 18:05:18.289: Failed to load module "appmenu-gtk-module"
+Gtk-Message: 18:05:18.290: Failed to load module "canberra-gtk-module"
+[7573:7573:1117/180518.312561:ERROR:edid_parser.cc(102)] Too short EDID data: manufacturer id
+[7573:7691:1117/180518.332571:ERROR:object_proxy.cc(632)] Failed to call method: org.freedesktop.DBus.ListActivatableNames: object_path= /org/freedesktop/DBus: org.freedesktop.DBus.Error.AccessDenied: An AppArmor policy prevents this sender from sending this message to this recipient; type="method_call", sender=":1.174" (uid=900 pid=7573 comm="/snap/chromium/1193/usr/lib/chromium-browser/chrom" label="snap.chromium.chromium (enforce)") interface="org.freedesktop.DBus" member="ListActivatableNames" error name="(unset)" requested_reply="0" destination="org.freedesktop.DBus" (bus)
+[7690:7690:1117/180518.366930:ERROR:viz_main_impl.cc(152)] Exiting GPU process due to errors during initialization
+[7709:7709:1117/180518.375297:ERROR:sandbox_linux.cc(374)] InitializeSandbox() called with multiple threads in process gpu-process.
+[7573:7573:1117/180521.398075:ERROR:CONSOLE(0)] "Access to XMLHttpRequest at 'https://ogads-pa.clients6.google.com/$rpc/google.internal.onegoogle.asyncdata.v1.AsyncDataService/GetAsyncData' from origin 'chrome-search://local-ntp' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: The value of the 'Access-Control-Allow-Credentials' header in the response is '' which must be 'true' when the request's credentials mode is 'include'. The credentials mode of requests initiated by the XMLHttpRequest is controlled by the withCredentials attribute.", source: chrome-search://local-ntp/local-ntp.html (0)
+Fontconfig error: Cannot load default config file: No such file: (null)
+[7573:7573:1117/180542.656246:ERROR:CONSOLE(0)] "Access to XMLHttpRequest at 'https://ogads-pa.clients6.google.com/$rpc/google.internal.onegoogle.asyncdata.v1.AsyncDataService/GetAsyncData' from origin 'chrome-search://local-ntp' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: The value of the 'Access-Control-Allow-Credentials' header in the response is '' which must be 'true' when the request's credentials mode is 'include'. The credentials mode of requests initiated by the XMLHttpRequest is controlled by the withCredentials attribute.", source: chrome-search://local-ntp/local-ntp.html (0)
+[7573:7573:1117/180652.419924:ERROR:CONSOLE(0)] "Access to XMLHttpRequest at 'https://ogads-pa.clients6.google.com/$rpc/google.internal.onegoogle.asyncdata.v1.AsyncDataService/GetAsyncData' from origin 'chrome-search://local-ntp' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: The value of the 'Access-Control-Allow-Credentials' header in the response is '' which must be 'true' when the request's credentials mode is 'include'. The credentials mode of requests initiated by the XMLHttpRequest is controlled by the withCredentials attribute.", source: chrome-search://local-ntp/local-ntp.html (0)
+[7573:7573:1117/180656.080684:ERROR:CONSOLE(0)] "Access to XMLHttpRequest at 'https://ogads-pa.clients6.google.com/$rpc/google.internal.onegoogle.asyncdata.v1.AsyncDataService/GetAsyncData' from origin 'chrome-search://local-ntp' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: The value of the 'Access-Control-Allow-Credentials' header in the response is '' which must be 'true' when the request's credentials mode is 'include'. The credentials mode of requests initiated by the XMLHttpRequest is controlled by the withCredentials attribute.", source: chrome-search://local-ntp/local-ntp.html (0)
+Gtk-Message: 18:09:10.999: Failed to load module "appmenu-gtk-module"
+Gtk-Message: 18:09:10.999: Failed to load module "canberra-gtk-module"
+[8787:8787:1117/180911.031595:ERROR:edid_parser.cc(102)] Too short EDID data: manufacturer id
+[8787:8903:1117/180911.052686:ERROR:object_proxy.cc(632)] Failed to call method: org.freedesktop.DBus.ListActivatableNames: object_path= /org/freedesktop/DBus: org.freedesktop.DBus.Error.AccessDenied: An AppArmor policy prevents this sender from sending this message to this recipient; type="method_call", sender=":1.235" (uid=900 pid=8787 comm="/snap/chromium/1193/usr/lib/chromium-browser/chrom" label="snap.chromium.chromium (enforce)") interface="org.freedesktop.DBus" member="ListActivatableNames" error name="(unset)" requested_reply="0" destination="org.freedesktop.DBus" (bus)
+[8904:8904:1117/180911.133881:ERROR:viz_main_impl.cc(152)] Exiting GPU process due to errors during initialization
+[8921:8921:1117/180911.165039:ERROR:sandbox_linux.cc(374)] InitializeSandbox() called with multiple threads in process gpu-process.
+[8787:8787:1117/180914.668502:ERROR:CONSOLE(0)] "Access to XMLHttpRequest at 'https://ogads-pa.clients6.google.com/$rpc/google.internal.onegoogle.asyncdata.v1.AsyncDataService/GetAsyncData' from origin 'chrome-search://local-ntp' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: The value of the 'Access-Control-Allow-Credentials' header in the response is '' which must be 'true' when the request's credentials mode is 'include'. The credentials mode of requests initiated by the XMLHttpRequest is controlled by the withCredentials attribute.", source: chrome-search://local-ntp/local-ntp.html (0)
+[8787:8787:1117/180918.758793:ERROR:CONSOLE(0)] "Access to XMLHttpRequest at 'https://ogads-pa.clients6.google.com/$rpc/google.internal.onegoogle.asyncdata.v1.AsyncDataService/GetAsyncData' from origin 'chrome-search://local-ntp' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: The value of the 'Access-Control-Allow-Credentials' header in the response is '' which must be 'true' when the request's credentials mode is 'include'. The credentials mode of requests initiated by the XMLHttpRequest is controlled by the withCredentials attribute.", source: chrome-search://local-ntp/local-ntp.html (0)

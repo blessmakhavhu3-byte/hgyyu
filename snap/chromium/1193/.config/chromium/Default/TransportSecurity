@@ -1,0 +1,26 @@
+{
+   "4T+CAu/NeyBfuZ3SgpJtDJeqaQBtOfBXJ7O3Q1zD+pM=": {
+      "expiry": 1794938544.321173,
+      "mode": "force-https",
+      "sts_include_subdomains": false,
+      "sts_observed": 1763402544.321174
+   },
+   "5EdUoB7YUY9zZV+2DkgVXgho8WUvp+D+6KpeUOhNQIM=": {
+      "expiry": 1794938958.455936,
+      "mode": "force-https",
+      "sts_include_subdomains": false,
+      "sts_observed": 1763402958.455936
+   },
+   "8/RrMmQlCD2Gsp14wUCE1P8r7B2C5+yE0+g79IPyRsc=": {
+      "expiry": 1794938951.816477,
+      "mode": "force-https",
+      "sts_include_subdomains": true,
+      "sts_observed": 1763402951.816479
+   },
+   "nAuqgR4iEWti7SOdT3UHPl6rmZU/DeaIm38P2O2OkgA=": {
+      "expiry": 1794938546.963988,
+      "mode": "force-https",
+      "sts_include_subdomains": false,
+      "sts_observed": 1763402546.963989
+   }
+}
